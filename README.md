@@ -85,7 +85,7 @@ Internet access returned. To make sure this wasn't a fluke, the entire reset-and
 - Internet access and full inter-LAN connectivity confirmed stable across both downstream and upstream segments, with the actual internet gateway untouched throughout.
 - Bandwidth restored to expected levels after the E1000 → VirtIO change, verified with the same `iperf3` methodology used to diagnose the original drop.
 - The fix for the recurring internet-access failure was validated by reproducing the entire factory-reset-and-rebuild procedure a second time to a clean success, not just trusted after a single working attempt.
-- A reusable, written OPNsense deployment procedure now exists for any future rebuild, along with a small PowerShell tool that makes image verification a consistent step rather than an easily-skipped one.
+- A reusable, written OPNsense deployment procedure now exists for any future rebuild, along with a [small PowerShell tool](scripts/Verification.ps1) that makes image verification a consistent step rather than an easily-skipped one.
 
 ## Lessons Learned
 
